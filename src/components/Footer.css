@@ -1,0 +1,109 @@
+.footer {
+  background-color: #0b2e75;
+  color: white;
+  padding: 40px 30px 15px;
+  margin-top: 40px;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+/* About Section */
+.footer-about h3 {
+  font-size: 24px;
+}
+
+.footer-about p {
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+/* Links */
+.footer-links h4,
+.footer-social h4 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  display: block;
+  color: white;
+  margin: 6px 0;
+  text-decoration: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ffcc00;
+}
+
+/* SOCIAL ICONS */
+.icons {
+  display: flex;
+  flex-direction: row; /* make icons in one line */
+  gap: 25px;
+  align-items: center;
+}
+
+.icon {
+  display: flex;
+  flex-direction: column;    /* icon above text – change to row if you want side-by-side */
+  align-items: center;
+  gap: 8px;
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+/* Circle background for icons */
+.icon i {
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  background: white;
+  color: #0b2e75;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+/* Hover effects */
+.icon:hover {
+  transform: translateY(-3px);
+  color: #ffcc00;
+}
+
+.icon:hover i {
+  background: #ffcc00;
+  color: #0b2e75;
+}
+
+/* Custom Brand Colors */
+.fb i {
+  background: #1877f2;
+  color: white;
+}
+.ig i {
+  background: #e4405f;
+  color: white;
+}
+.tw i {
+  background: #1da1f2;
+  color: white;
+}
+
+/* Footer bottom strip */
+.footer-bottom {
+  text-align: center;
+  margin-top: 25px;
+  padding-top: 10px;
+  font-size: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}

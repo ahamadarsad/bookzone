@@ -1,0 +1,54 @@
+.book-card {
+  width: 200px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+}
+
+.book-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.book-card h4 {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.price {
+  margin: 5px 0;
+  font-size: 15px;
+  color: #333;
+}
+
+/* Add to Cart Button */
+.add-btn {
+  margin-top: 8px;
+  background-color: #ffcc00;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background-color: #f6d870;
+}
+
+.add-btn.clicked {
+  background-color: #00c853;
+  color: white;
+  transform: scale(1.1);
+}

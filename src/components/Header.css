@@ -1,0 +1,155 @@
+/* ---------------- NAVBAR MAIN ---------------- */
+.navbar {
+  width: 100%;
+  background-color: #0b2e75;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 25px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 3000;
+}
+
+/* Add space so content is not hidden by navbar */
+body {
+  padding-top: 80px;
+}
+
+/* ---------------- LOGO ---------------- */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.brand-name {
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* ---------------- NAV LINKS (DESKTOP) ---------------- */
+.nav-center {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffcc00;
+}
+
+.cart-icon {
+  margin-right: 4px;
+}
+
+/* ---------------- LOGIN BUTTON ---------------- */
+.login-btn {
+  background-color: #ffcc00;
+  padding: 8px 16px;
+  border-radius: 6px;
+  color: black;
+  text-decoration: none;
+  font-weight: 600;
+  margin-right: 50px;
+}
+
+.login-btn:hover {
+  background-color: #ffd84a;
+}
+
+/* ---------------- HAMBURGER (MOBILE) ---------------- */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 28px;
+  height: 3px;
+  background: white;
+  transition: 0.3s;
+}
+
+/* Hamburger animation */
+.hamburger.open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 6px);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -6px);
+}
+
+/* ---------------- MOBILE MENU ---------------- */
+@media (max-width: 768px) {
+  .nav-center {
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background-color: #0b2e75;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 0;
+    gap: 20px;
+
+    /* Dropdown animation fix */
+    transform-origin: top;
+    transform: scaleY(0);
+    opacity: 0;
+    height: 0;
+    overflow: hidden;
+    transition: 0.3s ease;
+    z-index: 2000;
+  }
+
+  /* Show menu */
+  .nav-center.active {
+    transform: scaleY(1);
+    opacity: 1;
+    height: auto;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .desktop-login {
+    display: none;
+  }
+
+  .mobile-login {
+    display: block;
+  }
+}
+
+/* ---------------- DESKTOP ---------------- */
+@media (min-width: 769px) {
+  .mobile-login {
+    display: none;
+  }
+}
